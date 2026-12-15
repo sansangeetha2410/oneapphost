@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reconciliation Automation Engine</title>
+  <meta name="description" content="26AS TDS Reconciliation Automation Engine — compare 26AS Form data against book entries, approve matches, and post to GL." />
+
+  <!-- Design tokens and base styles -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sidebar.css" />
+</head>
+<body>
+
+<!-- ── App Shell ────────────────────────────────────────────────────────── -->
+<div class="app-shell">
+
+  <!-- Sidebar -->
+  <aside id="app-sidebar" class="sidebar" role="navigation" aria-label="Main navigation"></aside>
+
+  <!-- Main content area -->
+  <div class="main-content" id="main-content">
+    <!-- Screen root: router renders each page here -->
+    <div id="screen-root" role="main"></div>
+  </div>
+
+</div>
+
+<!-- ============================================================
+     SCRIPTS
+     Load order: data → utils → state → sidebar → notifications → pages → router
+     ============================================================ -->
+
+<!-- Data layer -->
+<script src="js/mock-data.js"></script>
+
+<!-- Utilities -->
+<script src="js/utils.js"></script>
+
+<!-- Global state manager -->
+<script src="js/state.js"></script>
+
+<!-- UI modules -->
+<script src="js/sidebar.js"></script>
+<script src="js/notifications.js"></script>
+
+<!-- Page modules -->
+<script src="js/summary.js"></script>
+<script src="js/upload.js"></script>
+<script src="js/queue.js"></script>
+<script src="js/comparison.js"></script>
+<script src="js/match-summary.js"></script>
+<script src="js/accounting.js"></script>
+<script src="js/approval.js"></script>
+
+<!-- Router (must come last) -->
+<script src="js/router.js"></script>
+
+<!-- Bootstrap app -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Build sidebar
+    Sidebar.buildSidebar();
+
+    // Build notification UI
+    Notifications.buildNotifUI();
+
+    // Initialize router (triggers first screen render)
+    Router.init();
+
+    // Close any open dropdown on Escape key
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        document.querySelectorAll('.modal-backdrop').forEach(m => {
+          if (m.style.display !== "none") m.style.display = "none";
+        });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

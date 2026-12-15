@@ -1,0 +1,124 @@
+/* ============================================================
+   DESIGN TOKENS — 26AS/168 Reconciliation Automation Engine
+   All CSS custom properties extracted from theme.css + inline styles
+   ============================================================ */
+
+:root {
+  /* ── Typography ── */
+  --font-noto-sans: 'Noto Sans', sans-serif;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* ── Font sizes ── */
+  --text-label: 12px;
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 22px;
+  --text-h6: 18px;
+
+  /* ── Border radii ── */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-card: 12px;
+  --radius-button: 9999px;
+
+  /* ── Base theme ── */
+  --background: #ffffff;
+  --foreground: #181d27;
+  --card: #ffffff;
+  --card-foreground: #181d27;
+  --input-background: #f3f3f5;
+  --border: rgba(0,0,0,0.1);
+
+  /* ── Gray scale ── */
+  --colors-grays-50:  #fafafa;
+  --colors-grays-100: #f5f5f5;
+  --colors-grays-200: #e9eaeb;
+  --colors-grays-300: #d5d7da;
+  --colors-grays-400: #a4a7ae;
+  --colors-grays-500: #717680;
+  --colors-grays-600: #535862;
+  --colors-grays-700: #414651;
+  --colors-grays-800: #1d2939;
+  --colors-grays-900: #181d27;
+
+  /* ── Primary / Blue ── */
+  --colors-primary-25:  #edf3fd;
+  --colors-primary-50:  #d1e0fa;
+  --colors-primary-100: #b8cff7;
+  --colors-primary-200: #99baf5;
+  --colors-primary-300: #6695ee;
+  --colors-primary-400: #3375ea;
+  --colors-primary-500: #0053e5;
+  --colors-primary-600: #0042b7;
+  --colors-primary-700: #003289;
+  --colors-primary-800: #001e6e;
+  --colors-primary-900: #001254;
+
+  /* ── Success / Green ── */
+  --colors-success-50:  #ecfdf3;
+  --colors-success-100: #dcfae6;
+  --colors-success-200: #abefc6;
+  --colors-success-300: #6ce9a6;
+  --colors-success-400: #32d583;
+  --colors-success-500: #17b26a;
+  --colors-success-600: #079455;
+  --colors-success-700: #067647;
+  --colors-success-800: #05603a;
+
+  /* ── Warning / Amber ── */
+  --colors-warnings-50:  #fefbe8;
+  --colors-warnings-100: #fef3c7;
+  --colors-warnings-200: #feee95;
+  --colors-warnings-300: #fde272;
+  --colors-warnings-400: #fac515;
+  --colors-warnings-500: #eaaa08;
+  --colors-warnings-600: #ca8504;
+  --colors-warnings-700: #a15c07;
+  --colors-warnings-800: #854a0e;
+
+  /* ── Error / Red ── */
+  --colors-error-50:  #fef3f2;
+  --colors-error-100: #fee4e2;
+  --colors-error-200: #fecdca;
+  --colors-error-300: #fca5a5;
+  --colors-error-400: #f97066;
+  --colors-error-500: #f04438;
+  --colors-error-600: #d92d20;
+  --colors-error-700: #b42318;
+  --colors-error-800: #912018;
+
+  /* ── Alias: errors (same as error, used in original code) ── */
+  --colors-errors-50:  var(--colors-error-50);
+  --colors-errors-100: var(--colors-error-100);
+  --colors-errors-200: var(--colors-error-200);
+  --colors-errors-300: var(--colors-error-300);
+  --colors-errors-400: var(--colors-error-400);
+  --colors-errors-500: var(--colors-error-500);
+  --colors-errors-600: var(--colors-error-600);
+  --colors-errors-700: var(--colors-error-700);
+
+  /* ── Sidebar ── */
+  --sidebar-w-collapsed: 64px;
+  --sidebar-w-expanded:  220px;
+  --sidebar-bg: #ffffff;
+  --sidebar-border: var(--colors-grays-200);
+
+  /* ── Shadow ── */
+  --shadow-sm:  0 1px 4px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.10);
+  --shadow-lg:  0 8px 24px rgba(0,0,0,0.12);
+  --shadow-xl:  0 20px 60px rgba(0,0,0,0.18);
+  --shadow-2xl: 0 24px 64px rgba(0,0,0,0.18);
+
+  /* ── Z-index scale ── */
+  --z-sidebar: 30;
+  --z-header:  10;
+  --z-dropdown: 19;
+  --z-overlay: 40;
+  --z-modal:   60;
+  --z-notif:   45;
+  --z-tooltip: 50;
+}
